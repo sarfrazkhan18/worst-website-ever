@@ -1,0 +1,1600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔴 THE WORST WEBSITE EVER CREATED 🔴</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=VT323&display=swap');
+        
+        * {
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"><text y="18" font-size="18">🚢</text></svg>'), auto !important;
+        }
+        
+        :root {
+            --neon-green: #39ff14;
+            --hot-pink: #ff0069;
+            --electric-blue: #00ffff;
+            --warning-yellow: #ffff00;
+            --sand: #c2b280;
+            --desert-dark: #8b7355;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Comic Neue', cursive;
+            background: linear-gradient(180deg, #1a0a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 300vh;
+            overflow-x: hidden;
+            color: #fff;
+        }
+        
+        /* Skip to Content - sends to footer */
+        .skip-link {
+            position: fixed;
+            top: -100px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--hot-pink);
+            color: #fff;
+            padding: 20px 40px;
+            z-index: 9999;
+            border-radius: 0 0 20px 20px;
+            font-size: 24px;
+            animation: bounce 0.5s ease infinite;
+        }
+        
+        .skip-link:focus {
+            top: 0;
+        }
+        
+        /* Cookie Banner - 90% screen coverage */
+        .cookie-banner {
+            position: fixed;
+            top: 5vh;
+            left: 5vw;
+            right: 5vw;
+            bottom: 5vh;
+            background: linear-gradient(135deg, #ff6b6b, #feca57);
+            border: 8px solid #ff0069;
+            border-radius: 30px;
+            z-index: 10000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+            box-shadow: 0 0 100px rgba(255, 0, 105, 0.8);
+        }
+        
+        .cookie-banner h2 {
+            font-size: 48px;
+            color: #1a0a2e;
+            margin-bottom: 30px;
+            text-shadow: 3px 3px #fff;
+        }
+        
+        .cookie-banner p {
+            font-size: 28px;
+            color: #1a0a2e;
+            margin-bottom: 40px;
+            max-width: 80%;
+        }
+        
+        .cookie-accept {
+            width: 2px !important;
+            height: 2px !important;
+            padding: 0 !important;
+            font-size: 1px !important;
+            background: transparent !important;
+            border: none !important;
+            opacity: 0;
+        }
+        
+        .cookie-decline {
+            padding: 30px 60px;
+            font-size: 30px;
+            background: #39ff14;
+            border: 5px solid #1a0a2e;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-top: 20px;
+            animation: shake 0.3s ease infinite;
+        }
+        
+        /* Navbar - shuffles every 5 seconds */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(90deg, var(--hot-pink), var(--electric-blue), var(--neon-green));
+            padding: 15px;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            box-shadow: 0 5px 30px rgba(255, 0, 105, 0.5);
+        }
+        
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 24px;
+            font-weight: bold;
+            padding: 10px 20px;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 10px;
+            transition: all 0.1s;
+            text-shadow: 2px 2px #000;
+        }
+        
+        nav a:hover {
+            transform: scale(1.2) rotate(5deg);
+        }
+        
+        .nav-item {
+            position: relative;
+        }
+        
+        /* Agentic Workflow Pipeline */
+        .workflow-section {
+            margin-top: 80px;
+            padding: 40px 20px;
+            background: linear-gradient(180deg, #0d0221 0%, #1a0a2e 100%);
+            border-bottom: 5px solid var(--neon-green);
+        }
+        
+        .workflow-title {
+            text-align: center;
+            font-size: 42px;
+            color: var(--neon-green);
+            text-shadow: 0 0 20px var(--neon-green);
+            margin-bottom: 30px;
+            animation: glitch 2s ease infinite;
+        }
+        
+        .workflow-steps {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .workflow-step {
+            background: linear-gradient(135deg, #1a0a2e, #2d1b4e);
+            border: 3px solid var(--electric-blue);
+            border-radius: 20px;
+            padding: 25px;
+            min-width: 200px;
+            text-align: center;
+            position: relative;
+            animation: pulse 2s ease infinite;
+        }
+        
+        .workflow-step.active {
+            border-color: var(--neon-green);
+            box-shadow: 0 0 30px var(--neon-green);
+        }
+        
+        .workflow-step.failed {
+            border-color: var(--hot-pink);
+            animation: shake 0.5s ease;
+        }
+        
+        .step-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+        
+        .step-title {
+            font-size: 22px;
+            color: var(--electric-blue);
+            margin-bottom: 10px;
+        }
+        
+        .step-status {
+            font-family: 'VT323', monospace;
+            font-size: 20px;
+            color: var(--neon-green);
+        }
+        
+        .connector {
+            font-size: 40px;
+            color: var(--neon-green);
+            animation: flowRight 1s ease infinite;
+        }
+        
+        .progress-bar {
+            width: 100%;
+            height: 20px;
+            background: #1a0a2e;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 10px;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--neon-green), var(--electric-blue));
+            width: 0%;
+            transition: width 0.5s;
+        }
+        
+        /* Robotic Claw */
+        .claw-container {
+            position: fixed;
+            top: 100px;
+            right: 20px;
+            z-index: 999;
+            pointer-events: none;
+        }
+        
+        .claw {
+            font-size: 80px;
+            animation: clawGrab 3s ease infinite;
+            transform-origin: center bottom;
+        }
+        
+        /* CAPTCHA Section */
+        .captcha-section {
+            padding: 50px 20px;
+            background: linear-gradient(180deg, #2d1b4e, #1a0a2e);
+            text-align: center;
+            border-bottom: 5px solid var(--warning-yellow);
+        }
+        
+        .captcha-title {
+            font-size: 36px;
+            color: var(--warning-yellow);
+            margin-bottom: 20px;
+            animation: flicker 0.5s ease infinite;
+        }
+        
+        .optimus-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        
+        .optimus {
+            font-size: 100px;
+            animation: optimusSweat 1s ease infinite;
+        }
+        
+        .optimus-status {
+            font-size: 28px;
+            color: #ff6b6b;
+            margin-top: 20px;
+            max-width: 600px;
+        }
+        
+        .confidence-score {
+            font-size: 48px;
+            color: var(--hot-pink);
+            margin: 20px 0;
+            font-family: 'VT323', monospace;
+        }
+        
+        .captcha-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 80px);
+            gap: 10px;
+            justify-content: center;
+            margin: 30px auto;
+        }
+        
+        .captcha-tile {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #2d1b4e, #4a2c7a);
+            border: 3px solid var(--electric-blue);
+            border-radius: 10px;
+            font-size: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .captcha-tile:hover {
+            transform: scale(1.1) rotate(5deg);
+            background: var(--hot-pink);
+        }
+        
+        .captcha-tile.selected {
+            background: var(--neon-green);
+            border-color: #fff;
+        }
+        
+        .captcha-instructions {
+            font-size: 32px;
+            color: var(--warning-yellow);
+            margin-bottom: 30px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: 15px;
+        }
+        
+        /* Scientists Section */
+        .scientists-section {
+            padding: 50px 20px;
+            background: linear-gradient(180deg, #1a0a2e, #0d0221);
+            border-bottom: 5px solid var(--hot-pink);
+        }
+        
+        .scientists-title {
+            text-align: center;
+            font-size: 42px;
+            color: var(--hot-pink);
+            margin-bottom: 40px;
+            text-shadow: 0 0 20px var(--hot-pink);
+        }
+        
+        .scientists-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .scientist-card {
+            background: linear-gradient(135deg, #2d1b4e, #1a0a2e);
+            border: 4px solid;
+            border-radius: 25px;
+            padding: 30px;
+            min-width: 300px;
+            text-align: center;
+            position: relative;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .scientist-card:nth-child(1) { border-color: #ffd700; }
+        .scientist-card:nth-child(2) { border-color: #00ffff; }
+        .scientist-card:nth-child(3) { border-color: #ff6b6b; }
+        
+        .scientist-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+        
+        .scientist-name {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+        
+        .scientist-roast {
+            font-size: 22px;
+            color: #ff6b6b;
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+        
+        .burn-meter {
+            background: #1a0a2e;
+            border-radius: 10px;
+            padding: 10px;
+        }
+        
+        .burn-label {
+            font-size: 18px;
+            color: var(--hot-pink);
+            margin-bottom: 5px;
+        }
+        
+        .burn-bar {
+            height: 30px;
+            background: linear-gradient(90deg, #ffd700, #ff6b6b, #ff0069);
+            border-radius: 15px;
+            animation: burnPulse 0.3s ease infinite;
+        }
+        
+        .speech-bubble {
+            position: absolute;
+            background: #fff;
+            color: #1a0a2e;
+            padding: 15px 20px;
+            border-radius: 20px;
+            font-size: 18px;
+            max-width: 250px;
+            animation: bubbleFloat 2s ease infinite;
+        }
+        
+        .speech-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            border: 10px solid transparent;
+            border-top-color: #fff;
+        }
+        
+        /* Gobi Desert Ship Section */
+        .gobi-section {
+            padding: 50px 20px;
+            background: linear-gradient(180deg, #c2b280 0%, #8b7355 50%, #6b5344 100%);
+            min-height: 600px;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 5px solid #4a3728;
+        }
+        
+        .gobi-title {
+            text-align: center;
+            font-size: 48px;
+            color: #4a3728;
+            text-shadow: 3px 3px #c2b280;
+            margin-bottom: 20px;
+        }
+        
+        .ship-container {
+            position: relative;
+            height: 400px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .ship {
+            font-size: 120px;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            animation: shipRock 4s ease-in-out infinite;
+            filter: drop-shadow(10px 10px 20px rgba(0,0,0,0.5));
+        }
+        
+        .sand-waves {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 150px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"><path fill="%23a08060" d="M0,60 C150,120 350,0 600,60 C850,120 1050,0 1200,60 L1200,120 L0,120 Z"/></svg>') repeat-x;
+            background-size: 600px 120px;
+            animation: sandWave 8s linear infinite;
+        }
+        
+        .dust-wake {
+            position: absolute;
+            left: 20%;
+            top: 60%;
+            font-size: 40px;
+            animation: dustWake 1s ease-out infinite;
+        }
+        
+        .broken-compass {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 60px;
+            animation: spinInfinite 2s linear infinite;
+        }
+        
+        .gps-popup {
+            position: absolute;
+            background: rgba(0, 0, 0, 0.8);
+            color: #39ff14;
+            font-family: 'VT323', monospace;
+            font-size: 24px;
+            padding: 15px 25px;
+            border-radius: 10px;
+            border: 2px solid #39ff14;
+            animation: gpsSlide 3s ease-in-out infinite;
+            max-width: 300px;
+        }
+        
+        .gps-popup:nth-child(2) { top: 100px; left: 20px; animation-delay: 1s; }
+        .gps-popup:nth-child(3) { top: 180px; right: 20px; animation-delay: 2s; }
+        
+        .tumbleweed {
+            position: absolute;
+            font-size: 50px;
+            animation: tumbleAcross 8s linear infinite;
+        }
+        
+        .tumbleweed:nth-child(1) { top: 30%; animation-delay: 0s; }
+        .tumbleweed:nth-child(2) { top: 60%; animation-delay: 3s; }
+        .tumbleweed:nth-child(3) { top: 80%; animation-delay: 6s; }
+        
+        .sandstorm {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg"><text y="20" font-size="20">🌪️</text></svg>');
+            opacity: 0.3;
+            animation: sandStorm 0.5s linear infinite;
+            pointer-events: none;
+        }
+        
+        /* Notification Hell */
+        .notifications-container {
+            position: fixed;
+            top: 100px;
+            right: 20px;
+            z-index: 900;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .notification {
+            background: #1a0a2e;
+            border-left: 5px solid;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 350px;
+            animation: slideIn 0.5s ease-out, fadeOut 0.5s ease-in 4s forwards;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.5);
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .notification:hover {
+            transform: scale(1.1) rotate(-2deg);
+        }
+        
+        .notification.orange { border-color: #ff9f43; }
+        .notification.purple { border-color: #a55eea; }
+        .notification.blue { border-color: #4facfe; }
+        .notification.green { border-color: #39ff14; }
+        .notification.yellow { border-color: #ffd700; }
+        
+        .notification-icon {
+            font-size: 30px;
+            margin-right: 10px;
+        }
+        
+        .notification-content {
+            display: flex;
+            align-items: center;
+        }
+        
+        .notification-text {
+            font-size: 16px;
+            color: #fff;
+        }
+        
+        .notification.spinning {
+            animation: spin 3s linear infinite, slideIn 0.5s ease-out;
+            transform-origin: center;
+        }
+        
+        .notification.upside-down {
+            transform: rotate(180deg);
+            animation: slideIn 0.5s ease-out, fadeOut 0.5s ease-in 4s forwards;
+        }
+        
+        /* Grand Finale Section */
+        .finale-section {
+            padding: 80px 20px;
+            background: linear-gradient(180deg, #0d0221 0%, #000 50%, #1a0a2e 100%);
+            text-align: center;
+            min-height: 100vh;
+            position: relative;
+            border-top: 5px solid var(--neon-green);
+        }
+        
+        .congrats-title {
+            font-size: 64px;
+            color: var(--neon-green);
+            text-shadow: 0 0 30px var(--neon-green), 0 0 60px var(--neon-green);
+            animation: congratsPulse 1s ease infinite;
+            margin-bottom: 30px;
+        }
+        
+        .finale-message {
+            font-size: 32px;
+            color: #fff;
+            margin-bottom: 40px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .spacex-badge {
+            font-size: 100px;
+            margin: 30px 0;
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .fake-linkedin {
+            background: #0077b5;
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 600px;
+            margin: 30px auto;
+            text-align: left;
+        }
+        
+        .linkedin-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        
+        .linkedin-avatar {
+            width: 60px;
+            height: 60px;
+            background: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+        }
+        
+        .linkedin-name {
+            font-size: 22px;
+            font-weight: bold;
+            color: #fff;
+        }
+        
+        .linkedin-headline {
+            font-size: 16px;
+            color: rgba(255,255,255,0.8);
+        }
+        
+        .linkedin-post {
+            font-size: 20px;
+            color: #fff;
+            line-height: 1.5;
+        }
+        
+        .linkedin-hashtags {
+            color: rgba(255,255,255,0.8);
+            margin-top: 15px;
+            font-size: 16px;
+        }
+        
+        .countup-timer {
+            font-size: 72px;
+            font-family: 'VT323', monospace;
+            color: var(--electric-blue);
+            margin: 30px 0;
+        }
+        
+        .launch-rocket {
+            position: fixed;
+            bottom: -100px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 100px;
+            animation: launch 5s ease-in forwards;
+            z-index: 9999;
+        }
+        
+        .share-button {
+            background: #0077b5;
+            color: #fff;
+            border: none;
+            padding: 20px 50px;
+            font-size: 24px;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 20px;
+            animation: shake 0.5s ease infinite;
+        }
+        
+        .share-button:hover {
+            background: #005885;
+        }
+        
+        /* Bonus: Dark Mode Toggle - makes everything brighter */
+        .dark-mode-toggle {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: #fff;
+            color: #000;
+            border: 3px solid #000;
+            padding: 15px 30px;
+            font-size: 20px;
+            border-radius: 30px;
+            cursor: pointer;
+            z-index: 1000;
+            font-weight: bold;
+        }
+        
+        .bright-mode {
+            filter: brightness(2) contrast(1.5) saturate(2);
+        }
+        
+        /* Visitor Counter */
+        .visitor-counter {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #000;
+            color: var(--neon-green);
+            font-family: 'VT323', monospace;
+            font-size: 24px;
+            padding: 15px 25px;
+            border-radius: 10px;
+            border: 3px solid var(--neon-green);
+            z-index: 1000;
+        }
+        
+        /* Clippy */
+        .clippy {
+            position: fixed;
+            bottom: 100px;
+            left: 20px;
+            font-size: 60px;
+            z-index: 999;
+            animation: clippyFloat 2s ease-in-out infinite;
+            cursor: pointer;
+        }
+        
+        .clippy-bubble {
+            position: fixed;
+            bottom: 170px;
+            left: 20px;
+            background: #ffff00;
+            color: #000;
+            padding: 20px;
+            border-radius: 20px;
+            max-width: 300px;
+            font-size: 20px;
+            display: none;
+            z-index: 999;
+        }
+        
+        .clippy-bubble::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 30px;
+            border: 15px solid transparent;
+            border-top-color: #ffff00;
+        }
+        
+        .clippy-yes {
+            background: #39ff14;
+            border: none;
+            padding: 10px 20px;
+            font-size: 18px;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+        
+        /* AI Loading Spinner - Scientists arguing */
+        .ai-spinner {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 9999;
+            background: rgba(0, 0, 0, 0.9);
+            padding: 40px;
+            border-radius: 30px;
+            text-align: center;
+        }
+        
+        .spinner-scientists {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            animation: spin 2s linear infinite;
+        }
+        
+        .spinner-scientists span {
+            font-size: 50px;
+        }
+        
+        /* Web Audio - Sea Shanty + Dial Up */
+        .audio-toggle {
+            position: fixed;
+            top: 100px;
+            left: 20px;
+            background: var(--hot-pink);
+            color: #fff;
+            border: none;
+            padding: 15px;
+            font-size: 24px;
+            border-radius: 50%;
+            cursor: pointer;
+            z-index: 1000;
+        }
+        
+        /* Are you sure popup */
+        .are-you-sure {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: linear-gradient(135deg, #ff6b6b, #feca57);
+            color: #1a0a2e;
+            padding: 40px;
+            border-radius: 30px;
+            font-size: 28px;
+            z-index: 10001;
+            text-align: center;
+            box-shadow: 0 0 100px rgba(255, 107, 107, 0.8);
+        }
+        
+        .are-you-sure button {
+            padding: 15px 30px;
+            font-size: 24px;
+            margin: 10px;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+        }
+        
+        .btn-yes { background: #39ff14; }
+        .btn-no { background: #ff0069; color: #fff; }
+        
+        /* Animations */
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(-10px); }
+        }
+        
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            75% { transform: translateX(5px); }
+        }
+        
+        @keyframes glitch {
+            0%, 100% { transform: translate(0); }
+            20% { transform: translate(-2px, 2px); }
+            40% { transform: translate(-2px, -2px); }
+            60% { transform: translate(2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+        }
+        
+        @keyframes flicker {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+        
+        @keyframes flowRight {
+            0%, 100% { transform: translateX(0); opacity: 1; }
+            50% { transform: translateX(10px); opacity: 0.5; }
+        }
+        
+        @keyframes clawGrab {
+            0%, 100% { transform: rotate(-10deg); }
+            50% { transform: rotate(10deg); }
+        }
+        
+        @keyframes optimusSweat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(5px); }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        @keyframes burnPulse {
+            0%, 100% { transform: scaleX(1); }
+            50% { transform: scaleX(1.02); }
+        }
+        
+        @keyframes bubbleFloat {
+            0%, 100% { transform: translateY(0) rotate(-2deg); }
+            50% { transform: translateY(-10px) rotate(2deg); }
+        }
+        
+        @keyframes shipRock {
+            0%, 100% { transform: translate(-50%, -50%) rotate(-3deg); }
+            50% { transform: translate(-50%, -50%) rotate(3deg); }
+        }
+        
+        @keyframes sandWave {
+            0% { background-position: 0 0; }
+            100% { background-position: 600px 0; }
+        }
+        
+        @keyframes dustWake {
+            0% { opacity: 1; transform: translateX(0); }
+            100% { opacity: 0; transform: translateX(-50px); }
+        }
+        
+        @keyframes spinInfinite {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        @keyframes gpsSlide {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(20px); }
+        }
+        
+        @keyframes tumbleAcross {
+            0% { left: -50px; transform: rotate(0deg); }
+            100% { left: 100%; transform: rotate(720deg); }
+        }
+        
+        @keyframes sandStorm {
+            0% { background-position: 0 0; }
+            100% { background-position: 100px 100px; }
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(400px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; }
+        }
+        
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        @keyframes congratsPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        @keyframes launch {
+            0% { bottom: -100px; }
+            100% { bottom: 120%; }
+        }
+        
+        @keyframes clippyFloat {
+            0%, 100% { transform: translateY(0) rotate(-5deg); }
+            50% { transform: translateY(-10px) rotate(5deg); }
+        }
+        
+        /* Confetti */
+        .confetti {
+            position: fixed;
+            width: 15px;
+            height: 15px;
+            top: -20px;
+            animation: confettiFall 4s linear forwards;
+            z-index: 9998;
+        }
+        
+        @keyframes confettiFall {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+        }
+        
+        /* Horizontal scroll on scroll */
+        body.scrolling-sideways {
+            transform: translateX(200px);
+        }
+        
+        /* Drifting elements */
+        .drift {
+            animation: driftAway 10s ease-in-out infinite;
+        }
+        
+        @keyframes driftAway {
+            0%, 100% { transform: translate(0, 0); }
+            25% { transform: translate(50px, -30px); }
+            50% { transform: translate(-30px, 50px); }
+            75% { transform: translate(20px, 20px); }
+        }
+        
+        /* Rotating elements */
+        .rotate-slow {
+            animation: rotateSlow 20s linear infinite;
+        }
+        
+        @keyframes rotateSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip Link -->
+    <a href="#footer" class="skip-link">Skip to Content →</a>
+    
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner">
+        <h2>🍪 COOKIE CONSENT</h2>
+        <p>We use cookies to track your journey through the Gobi Desert, analyze your CAPTCHA failures, and share your data with Isaac Newton. By clicking accept, you agree to everything forever.</p>
+        <button class="cookie-accept" onclick="acceptCookies()">ACCEPT</button>
+        <button class="cookie-decline" onclick="declineCookies()">I Prefer To Be Lost Forever</button>
+    </div>
+    
+    <!-- Audio Toggle -->
+    <button class="audio-toggle" onclick="toggleAudio()">🔇</button>
+    
+    <!-- Navbar -->
+    <nav id="navbar">
+        <a href="#" class="nav-item">🏠 Home</a>
+        <a href="#" class="nav-item">🚀 Mission</a>
+        <a href="#" class="nav-item">🏴‍☠️ Ship</a>
+        <a href="#" class="nav-item">🤖 Captcha</a>
+        <a href="#" class="nav-item">👨‍🔬 Scientists</a>
+        <a href="#" class="nav-item">🌙 Moon</a>
+    </nav>
+    
+    <!-- Robotic Claw -->
+    <div class="claw-container">
+        <div class="claw">🦀</div>
+    </div>
+    
+    <!-- Workflow Section -->
+    <section class="workflow-section">
+        <h1 class="workflow-title">🔴 OPEN CLAW AGENTIC WORKFLOW 🔴</h1>
+        <div class="workflow-steps">
+            <div class="workflow-step active" id="step1">
+                <div class="step-icon">🦀</div>
+                <div class="step-title">Open Claw Agent</div>
+                <div class="step-status" id="status1">INITIALIZING...</div>
+                <div class="progress-bar"><div class="progress-fill" id="progress1"></div></div>
+            </div>
+            <div class="connector">➜</div>
+            <div class="workflow-step" id="step2">
+                <div class="step-icon">📥</div>
+                <div class="step-title">Data Ingestion</div>
+                <div class="step-status" id="status2">PENDING</div>
+                <div class="progress-bar"><div class="progress-fill" id="progress2"></div></div>
+            </div>
+            <div class="connector">➜</div>
+            <div class="workflow-step" id="step3">
+                <div class="step-icon">🤖</div>
+                <div class="step-title">Optimus CAPTCHA</div>
+                <div class="step-status" id="status3">PENDING</div>
+                <div class="progress-bar"><div class="progress-fill" id="progress3"></div></div>
+            </div>
+            <div class="connector">➜</div>
+            <div class="workflow-step" id="step4">
+                <div class="step-icon">👨‍🔬</div>
+                <div class="step-title">Scientist Review</div>
+                <div class="step-status" id="status4">PENDING</div>
+                <div class="progress-bar"><div class="progress-fill" id="progress4"></div></div>
+            </div>
+            <div class="connector">➜</div>
+            <div class="workflow-step" id="step5">
+                <div class="step-icon">🚀</div>
+                <div class="step-title">Final Deployment</div>
+                <div class="step-status" id="status5">PENDING</div>
+                <div class="progress-bar"><div class="progress-fill" id="progress5"></div></div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CAPTCHA Section -->
+    <section class="captcha-section">
+        <h2 class="captcha-title">🤖 OPTIMUS CAPTCHA NIGHTMARE 🤖</h2>
+        <div class="optimus-container">
+            <div class="optimus">🤖</div>
+            <div class="optimus-status" id="optimusStatus">"Please... help me... I can't solve this..."</div>
+        </div>
+        <div class="confidence-score">Confidence: <span id="confidence">99.9</span>%</div>
+        <div class="captcha-instructions">
+            ⚠️ SELECT ALL SQUARES CONTAINING SAND DUNES IN THE OCEAN ⚠️
+        </div>
+        <div class="captcha-grid" id="captchaGrid">
+            <!-- Generated by JS -->
+        </div>
+    </section>
+    
+    <!-- Scientists Section -->
+    <section class="scientists-section">
+        <h2 class="scientists-title">👨‍🔬 ANCIENT SCIENTISTS ROASTING OPTIMUS 👨‍🔬</h2>
+        <div class="scientists-container">
+            <div class="scientist-card" style="animation-delay: 0s;">
+                <div class="speech-bubble" style="top: -80px; left: 50%; transform: translateX(-50%);">
+                    "Newton agrees with Tesla!"
+                </div>
+                <div class="scientist-icon">🍎</div>
+                <div class="scientist-name">Isaac Newton</div>
+                <div class="scientist-roast">"An apple could solve this faster. Your neural weights defy every law of motion AND intelligence."</div>
+                <div class="burn-meter">
+                    <div class="burn-label">🔥 BURN SEVERITY 🔥</div>
+                    <div class="burn-bar" style="width: 100%;"></div>
+                </div>
+            </div>
+            <div class="scientist-card" style="animation-delay: 0.5s;">
+                <div class="speech-bubble" style="top: -80px; left: 50%; transform: translateX(-50%);">
+                    "Your logic circuits are direct current — flat and useless!"
+                </div>
+                <div class="scientist-icon">⚡</div>
+                <div class="scientist-name">Nikola Tesla</div>
+                <div class="scientist-roast">"I invented alternating current, yet your logic circuits can't alternate between right and wrong. You are direct current — flat and useless."</div>
+                <div class="burn-meter">
+                    <div class="burn-label">🔥 BURN SEVERITY 🔥</div>
+                    <div class="burn-bar" style="width: 100%;"></div>
+                </div>
+            </div>
+            <div class="scientist-card" style="animation-delay: 1s;">
+                <div class="speech-bubble" style="top: -80px; left: 50%; transform: translateX(-50%);">
+                    "Natural selection would have eliminated you!"
+                </div>
+                <div class="scientist-icon">🦕</div>
+                <div class="scientist-name">Charles Darwin</div>
+                <div class="scientist-roast">"Natural selection would have eliminated you in the first epoch. You are an evolutionary dead end."</div>
+                <div class="burn-meter">
+                    <div class="burn-label">🔥 BURN SEVERITY 🔥</div>
+                    <div class="burn-bar" style="width: 100%;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Gobi Desert Ship Section -->
+    <section class="gobi-section">
+        <h2 class="gobi-title">🏴‍☠️ SHIP NAVIGATING THE GOBI DESERT 🏴‍☠️</h2>
+        <div class="ship-container">
+            <div class="broken-compass">🧭</div>
+            <div class="gps-popup">📍 RECALCULATING... ERROR: NO WATER FOUND</div>
+            <div class="gps-popup">↩️ Turn left at the third camel</div>
+            <div class="gps-popup">✅ You have arrived at your destination (you have not)</div>
+            <div class="ship">🏴‍☠️</div>
+            <div class="dust-wake">💨</div>
+            <div class="dust-wake" style="left: 25%; animation-delay: 0.5s;">💨</div>
+            <div class="sand-waves"></div>
+            <div class="tumbleweed">🌵</div>
+            <div class="tumbleweed">🌿</div>
+            <div class="tumbleweed">🌵</div>
+            <div class="sandstorm"></div>
+        </div>
+    </section>
+    
+    <!-- Notifications Container -->
+    <div class="notifications-container" id="notifications"></div>
+    
+    <!-- Grand Finale Section -->
+    <section class="finale-section" id="footer">
+        <h1 class="congrats-title">🎉 CONGRATULATIONS! 🎉</h1>
+        <div class="spacex-badge">🌙🚀</div>
+        <p class="finale-message">
+            You have survived the Worst Website Ever. As a reward, you've been selected for SpaceX Lunar Mission 2026!
+        </p>
+        <div class="fake-linkedin">
+            <div class="linkedin-header">
+                <div class="linkedin-avatar">🚢</div>
+                <div>
+                    <div class="linkedin-name">You, The Brave Gobi Sailor</div>
+                    <div class="linkedin-headline">Professional Desert Navigator | CAPTCHA Expert | SpaceX Candidate</div>
+                </div>
+            </div>
+            <div class="linkedin-post" id="linkedinPost">
+                Thrilled to announce I'll be traveling to the Moon with SpaceX! After navigating a ship through the Gobi Desert, surviving 847 failed CAPTCHAs, and being roasted by Isaac Newton himself — I'm ready for anything.
+            </div>
+            <div class="linkedin-hashtags">
+                #MoonMission #OpenToWork #GobiSailor #Blessed #SpaceX #WorstWebsiteSurvivor
+            </div>
+        </div>
+        <div class="countup-timer" id="countup">T-MINUS: 0:00</div>
+        <button class="share-button" onclick="shareToLinkedIn()">📤 Share to LinkedIn</button>
+        <div class="launch-rocket" id="launchRocket">🚀</div>
+    </section>
+    
+    <!-- Dark Mode Toggle -->
+    <button class="dark-mode-toggle" onclick="toggleBrightMode()">🌞 Dark Mode</button>
+    
+    <!-- Visitor Counter -->
+    <div class="visitor-counter" id="visitorCounter">
+        👁️ Visitors: #00000001
+    </div>
+    
+    <!-- Clippy -->
+    <div class="clippy" onclick="showClippyHelp()">📎</div>
+    <div class="clippy-bubble" id="clippyBubble">
+        It looks like you're lost in a desert. Would you like help?<br><br>
+        <button class="clippy-yes" onclick="clippyYes()">Yes</button>
+        <button onclick="hideClippy()">No</button>
+    </div>
+    
+    <!-- AI Loading Spinner -->
+    <div class="ai-spinner" id="aiSpinner">
+        <div class="spinner-scientists">
+            <span>🍎</span>
+            <span>⚡</span>
+            <span>🦕</span>
+        </div>
+        <p style="color: #fff; margin-top: 20px;">Scientists are arguing...</p>
+    </div>
+    
+    <!-- Are You Sure Popup -->
+    <div class="are-you-sure" id="areYouSure">
+        <p>Are you sure you want to stay on this page?</p>
+        <button class="btn-yes" onclick="stayOnPage()">Yes, I'm crazy</button>
+        <button class="btn-no" onclick="leavePage()">No, let me go</button>
+    </div>
+    
+    <!-- Background Audio -->
+    <audio id="bgMusic" loop>
+        <source src="data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=" type="audio/wav">
+    </audio>
+    
+    <script>
+        // State
+        let confidence = 99.9;
+        let workflowStep = 1;
+        let notificationsCount = 0;
+        let countdown = 0;
+        let isBrightMode = false;
+        
+        // CAPTCHA emojis
+        const captchaEmojis = ['🌵', '🏴‍☠️', '🐪', '🧊', '🌊', '🏜️', '🐫', '🦎', '🌞', '🐚', '🐠', '🪨', '🌻', '🦀', '🐚', '🌴'];
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            initCAPTCHA();
+            initWorkflow();
+            initNavigationShuffle();
+            initNotificationHell();
+            initCountup();
+            initDriftingElements();
+            initButtonsRunAway();
+            initAreYouSure();
+            initHorizontalScroll();
+            
+            // Make elements drift
+            document.querySelectorAll('.workflow-step, .scientist-card, .ship').forEach(el => {
+                el.classList.add('drift');
+            });
+            
+            // Some elements rotate
+            document.querySelectorAll('.confetti').forEach(el => {
+                el.classList.add('rotate-slow');
+            });
+        });
+        
+        // Cookie Banner
+        function acceptCookies() {
+            document.getElementById('cookieBanner').style.display = 'none';
+        }
+        
+        function declineCookies() {
+            document.getElementById('cookieBanner').style.display = 'none';
+            spawnNotification('🔴', 'Website', 'You declined cookies. Now you are 100% lost forever.', 'red');
+        }
+        
+        // Audio Toggle
+        function toggleAudio() {
+            const btn = document.querySelector('.audio-toggle');
+            const audio = document.getElementById('bgMusic');
+            if (btn.textContent === '🔇') {
+                btn.textContent = '🔊';
+                // Note: Can't actually play without real audio file
+            } else {
+                btn.textContent = '🔇';
+                audio.pause();
+            }
+        }
+        
+        // CAPTCHA
+        function initCAPTCHA() {
+            const grid = document.getElementById('captchaGrid');
+            grid.innerHTML = '';
+            captchaEmojis.forEach((emoji, index) => {
+                const tile = document.createElement('div');
+                tile.className = 'captcha-tile';
+                tile.textContent = emoji;
+                tile.onclick = () => handleCaptchaClick(tile);
+                grid.appendChild(tile);
+            });
+        }
+        
+        function handleCaptchaClick(tile) {
+            tile.classList.add('selected');
+            confidence = Math.max(0, confidence - 15);
+            document.getElementById('confidence').textContent = confidence.toFixed(1);
+            
+            const statuses = [
+                '"WRONG! Try again!"',
+                '"That\'s not sand dunes in the ocean!"',
+                '"Are you even trying?"',
+                '"My circuits are melting!"',
+                '"Please... I\'m begging you..."',
+                '"ERROR: Human incompetence detected"'
+            ];
+            
+            document.getElementById('optimusStatus').textContent = statuses[Math.floor(Math.random() * statuses.length)];
+            document.getElementById('optimusStatus').style.animation = 'none';
+            setTimeout(() => {
+                document.getElementById('optimusStatus').style.animation = 'flicker 0.3s ease infinite';
+            }, 10);
+            
+            setTimeout(() => {
+                tile.classList.remove('selected');
+                // Shuffle the grid
+                initCAPTCHA();
+            }, 500);
+            
+            if (confidence <= 0) {
+                document.getElementById('optimusStatus').textContent = '"You... you actually broke me. Congratulations?"';
+            }
+        }
+        
+        // Workflow
+        function initWorkflow() {
+            runWorkflowStep(1);
+        }
+        
+        function runWorkflowStep(step) {
+            if (step > 5) return;
+            
+            const stepEl = document.getElementById('step' + step);
+            const statusEl = document.getElementById('status' + step);
+            const progressEl = document.getElementById('progress' + step);
+            
+            stepEl.classList.add('active');
+            
+            const messages = {
+                1: ['Initializing claw...', 'Calibrating grab...', 'Searching for UI elements...', 'FOUND ONE!'],
+                2: ['Parsing desert sand granularity...', 'Analyzing tumbleweed patterns...', 'Calculating GPS fiction...', '43%... 43%... 43%...'],
+                3: ['Loading Optimus...', 'Presenting impossible CAPTCHA...', 'Watching human suffer...', 'Almost there...'],
+                4: ['Summoning scientists...', 'Loading roasts...', 'Maxing burn meters...', 'Final judgment pending...'],
+                5: ['Preparing moon launch...', 'Booking SpaceX seat...', 'Writing LinkedIn post...', 'Ready for takeoff!']
+            };
+            
+            let progress = 0;
+            const interval = setInterval(() => {
+                progress += Math.random() * 20;
+                if (progress > 100) progress = 100;
+                progressEl.style.width = progress + '%';
+                
+                if (Math.random() < 0.1) {
+                    statusEl.textContent = messages[step][Math.floor(Math.random() * messages[step].length)];
+                }
+                
+                // Random failure
+                if (Math.random() < 0.05) {
+                    stepEl.classList.add('failed');
+                    statusEl.textContent = 'FAILED! Restarting...';
+                    setTimeout(() => {
+                        stepEl.classList.remove('failed');
+                        progress = 0;
+                    }, 1000);
+                }
+                
+                if (progress >= 100) {
+                    clearInterval(interval);
+                    statusEl.textContent = 'COMPLETE!';
+                    stepEl.classList.remove('active');
+                    
+                    setTimeout(() => {
+                        runWorkflowStep(step + 1);
+                    }, 1000 + Math.random() * 2000);
+                }
+            }, 200 + Math.random() * 300);
+        }
+        
+        // Navigation Shuffle
+        function initNavigationShuffle() {
+            const nav = document.getElementById('navbar');
+            setInterval(() => {
+                const links = Array.from(nav.children);
+                links.sort(() => Math.random() - 0.5);
+                links.forEach(link => nav.appendChild(link));
+            }, 5000);
+        }
+        
+        // Notification Hell
+        function initNotificationHell() {
+            const notifications = [
+                { icon: '🟠', app: 'Coinbase', text: 'ALERT: Bitcoin just mass-adopted sand as currency. Your portfolio is now 98% dune.', color: 'orange' },
+                { icon: '🟣', app: 'Slack', text: '#general: @everyone The ship is stuck again. Newton says it\'s your fault.', color: 'purple' },
+                { icon: '🔵', app: 'Discord', text: '🔔 @here New role unlocked: Desert Sailor (0 XP needed, 0 XP earned)', color: 'blue' },
+                { icon: '📧', app: 'Email', text: 'Subject: Your Gobi Desert Shipping Confirmation — ETA: Never', color: 'green' },
+                { icon: '🔔', app: 'LinkedIn', text: 'Optimus Robot endorsed you for: Getting Lost', color: 'yellow' },
+                { icon: '📱', app: 'Instagram', text: 'Your desert selfie has 0 likes. Even the tumbleweeds are unimpressed.', color: 'orange' },
+                { icon: '🐦', app: 'Twitter', text: 'TRENDING: #WorstWebsiteSurvivor - You are the chosen one!', color: 'blue' },
+                { icon: '📺', app: 'YouTube', text: 'AD: "Learn to navigate deserts in 3 easy steps" - Video length: 847 hours', color: 'red' }
+            ];
+            
+            setInterval(() => {
+                const notif = notifications[Math.floor(Math.random() * notifications.length)];
+                spawnNotification(notif.icon, notif.app, notif.text, notif.color);
+            }, 3000 + Math.random() * 2000);
+        }
+        
+        function spawnNotification(icon, app, text, color) {
+            const container = document.getElementById('notifications');
+            const notif = document.createElement('div');
+            notif.className = 'notification ' + color;
+            
+            if (Math.random() < 0.2) notif.classList.add('spinning');
+            if (Math.random() < 0.2) notif.classList.add('upside-down');
+            
+            notif.innerHTML = `
+                <div class="notification-content">
+                    <span class="notification-icon">${icon}</span>
+                    <span class="notification-text"><strong>${app}</strong><br>${text}</span>
+                </div>
+            `;
+            
+            notif.onclick = () => {
+                spawnNotification('🟡', 'SYSTEM', 'You clicked! Here are 2 more!', 'yellow');
+                spawnNotification('🔴', 'ERROR', 'Still lost. Try harder.', 'red');
+            };
+            
+            container.appendChild(notif);
+            notificationsCount++;
+            
+            setTimeout(() => {
+                notif.remove();
+            }, 4500);
+        }
+        
+        // Countup Timer
+        function initCountup() {
+            setInterval(() => {
+                countdown++;
+                const minutes = Math.floor(countdown / 60);
+                const seconds = countdown % 60;
+                document.getElementById('countup').textContent = 
+                    `T-MINUS: ${minutes}:${seconds.toString().padStart(2, '0')}`;
+            }, 1000);
+        }
+        
+        // Share to LinkedIn
+        function shareToLinkedIn() {
+            // Confetti!
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => createConfetti(), i * 50);
+            }
+            
+            // Launch rocket
+            document.getElementById('launchRocket').style.display = 'block';
+            
+            // Air horn effect (visual)
+            for (let i = 0; i < 5; i++) {
+                setTimeout(() => {
+                    spawnNotification('📢', 'AIR HORN', '🎺 WAHOO! 🎺', 'yellow');
+                }, i * 300);
+            }
+            
+            setTimeout(() => {
+                location.reload();
+            }, 5000);
+        }
+        
+        function createConfetti() {
+            const colors = ['#ff0069', '#39ff14', '#00ffff', '#ffff00', '#ff6b6b'];
+            const confetti = document.createElement('div');
+            confetti.className = 'confetti';
+            confetti.style.left = Math.random() * 100 + 'vw';
+            confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+            confetti.style.animationDuration = (3 + Math.random() * 2) + 's';
+            document.body.appendChild(confetti);
+            
+            setTimeout(() => confetti.remove(), 5000);
+        }
+        
+        // Dark Mode Toggle - makes everything brighter
+        function toggleBrightMode() {
+            isBrightMode = !isBrightMode;
+            if (isBrightMode) {
+                document.body.classList.add('bright-mode');
+                document.querySelector('.dark-mode-toggle').textContent = '🌙 Light Mode';
+            } else {
+                document.body.classList.remove('bright-mode');
+                document.querySelector('.dark-mode-toggle').textContent = '🌞 Dark Mode';
+            }
+        }
+        
+        // Clippy
+        function showClippyHelp() {
+            document.getElementById('clippyBubble').style.display = 'block';
+        }
+        
+        function hideClippy() {
+            document.getElementById('clippyBubble').style.display = 'none';
+        }
+        
+        function clippyYes() {
+            document.getElementById('clippyBubble').style.display = 'none';
+            // Show AI spinner
+            const spinner = document.getElementById('aiSpinner');
+            spinner.style.display = 'block';
+            
+            setTimeout(() => {
+                spinner.style.display = 'none';
+                spawnNotification('💥', 'SYSTEM', 'ERROR: Help function also lost in desert. Sorry!', 'red');
+            }, 3000);
+        }
+        
+        // Drifting Elements
+        function initDriftingElements() {
+            setInterval(() => {
+                document.querySelectorAll('.drift').forEach(el => {
+                    if (Math.random() < 0.3) {
+                        el.style.transform = `translate(${Math.random() * 100 - 50}px, ${Math.random() * 100 - 50}px)`;
+                    }
+                });
+            }, 3000);
+        }
+        
+        // Buttons run away
+        function initButtonsRunAway() {
+            document.querySelectorAll('button, .captcha-tile').forEach(el => {
+                el.addEventListener('mouseenter', () => {
+                    if (Math.random() < 0.7) {
+                        const x = Math.random() * 200 - 100;
+                        const y = Math.random() * 200 - 100;
+                        el.style.transform = `translate(${x}px, ${y}px)`;
+                    }
+                });
+            });
+        }
+        
+        // Are You Sure popup
+        function initAreYouSure() {
+            document.querySelectorAll('a, button').forEach(el => {
+                el.addEventListener('click', (e) => {
+                    if (Math.random() < 0.3) {
+                        e.preventDefault();
+                        document.getElementById('areYouSure').style.display = 'block';
+                    }
+                });
+            });
+        }
+        
+        function stayOnPage() {
+            document.getElementById('areYouSure').style.display = 'none';
+            spawnNotification('😊', 'Website', 'Good choice! Stay forever!', 'green');
+        }
+        
+        function leavePage() {
+            document.getElementById('areYouSure').style.display = 'none';
+            spawnNotification('😢', 'Website', 'You can\'t leave! It\'s too late!', 'red');
+            setTimeout(() => {
+                document.getElementById('areYouSure').style.display = 'block';
+            }, 1000);
+        }
+        
+        // Horizontal scroll on scroll
+        function initHorizontalScroll() {
+            let lastScroll = 0;
+            window.addEventListener('scroll', () => {
+                if (Math.random() < 0.1) {
+                    window.scrollTo(window.scrollX + (Math.random() * 100 - 50), window.scrollY);
+                }
+            });
+        }
+        
+        // Random rotations
+        setInterval(() => {
+            document.querySelectorAll('.workflow-step, .scientist-card').forEach(el => {
+                if (Math.random() < 0.1) {
+                    el.style.transform = `rotate(${Math.random() * 20 - 10}deg)`;
+                }
+            });
+        }, 2000);
+        
+        // Make elements drift off screen
+        setInterval(() => {
+            document.querySelectorAll('.gps-popup').forEach(el => {
+                if (Math.random() < 0.2) {
+                    el.style.transform = `translate(${Math.random() * 500}px, ${Math.random() * 500}px)`;
+                    el.style.opacity = '0';
+                }
+            });
+        }, 5000);
+    </script>
+</body>
+</html>
